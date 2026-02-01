@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amarel – Catalogue</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="site-wrapper">
+    <nav class="main-nav">
+        <ul class="nav-left">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="catalogue.html">Catalogue</a></li>
+            <li class="products-menu">
+                <a  href="produits-pg/produits-pg.html">Produits</a>
+                <button class="dropdown-toggle">▼</button>
+                <ul class="dropdown">
+                    <li><a href="produits-pg/produits-pg.html">Petits pots gourmands</a></li>
+                    <li><a href="produits-bc/produits-bc.html">Boissons concentrées</a></li>
+                    <li><a href="produits-hi/produits-hi.html">Herboristerie I</a></li>
+                    <li><a href="produits-hii/produits-hii.html">Herboristerie II</a></li>
+                </ul>
+            </li>
+        </ul>
+    
+        <div class="nav-right">
+            <a href="panier.html" class="cart-btn">
+                🛒
+                <span class="cart-count" id="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+<main class="pdf-container">
+
+    <!-- Image de couverture du catalogue -->
+    <div class="catalogue-cover reveal">
+        <img 
+            src="https://amarel.bio/wp-content/uploads/2025/10/Couv-catalogue2025-vf-1-1920x649.jpg" 
+            alt="Couverture du catalogue Amarel"
+        >
+    </div>
+
+    <!-- PDF -->
+    <div class="reveal">
+        <iframe src="catalogue.pdf" title="Catalogue Amarel"></iframe>
+    </div>
+
+    <!-- Bouton téléchargement -->
+    <a href="catalogue.pdf" download class="download-btn reveal">
+        Télécharger le catalogue (PDF)
+    </a>
+
+</main>
+
+<footer class="footer reveal">
+    <p><strong>Téléphone :</strong> <a href="tel:+33123456789">01 23 45 67 89</a></p>
+    <p><strong>Email :</strong> <a href="mailto:contact@amarel.bio">contact@amarel.bio</a></p>
+    <p><strong>Adresse :</strong> 12 rue des Oliviers, 75000 Paris, France</p>
+</footer>
+
+<script src="js/script.js"></script>
+</div>
+</body>
+</html>

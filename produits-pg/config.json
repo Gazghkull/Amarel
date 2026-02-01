@@ -1,0 +1,50 @@
+[
+    {
+        "nom": "Lo viatjare - Ajvar de poivron",
+        "description": "Cette recette à base de poivron et aubergine me vient d'un voyage dans les Balkans. Les légumes sont longuement rôti au four, ce qui les fume et les caramélise légèrement, avec de l'huile et des aromates.",
+        "poids": "180g",
+        "prix": "5.50€",
+        "image": "Lo-viatjare.png",
+        "lien": "#"
+    },
+    {
+        "nom": "Lo-Complici - Chutney de Courgettes et Oignons",
+        "description": "L'inspiration est ici Indienne, `chatna`, sauce aigre-douces. Repris par les anglais ils sont devenus `chutney` et ce sont répandus sur le globe jusqu'à l'Occitanie ! S'allie particulièrement bien avec un fromage frais. ",
+        "poids": "180g",
+        "prix": "5.00€",
+        "image": "Lo-Complici.png",
+        "lien": "#"
+    },
+    {
+        "nom": "Lo Mediterranèu - Caviar d'Aubergine",
+        "description": "Recette plus connue sous nos latitudes et largement déclinée, l'aubergine est ici rôtie et assaisonnée d'aromates bien locales.",
+        "poids": "180g",
+        "prix": "5.50€",
+        "image": "Lo-Mediterraneu.png",
+        "lien": "#"
+    },
+    {
+        "nom": "Ketchup",
+        "description": "On ne le présente plus tant il est connu dans sa version industrielle... Il est ici revisité avec beaucoup d'amour, des tomates mûres à point, quelques légumes et aromates pour créer l'alchimie, le tout issu de la vallée de l'Hérault !",
+        "poids": "180g",
+        "prix": "5.50€",
+        "image": "None.png",
+        "lien": "#"
+    },
+    {
+        "nom": "L'Aventuros - Pesto de Gingembre et Curcuma",
+        "description": "L'intensité et les vertus du gingembre et du curcuma alliées dans une formule salée, avec de l'ail et des graines de tournesol torréfiées. S'accorde particulièrement bien avec un fromage frais. ",
+        "poids": "170g",
+        "prix": "5.50€",
+        "image": "Aventuros.png",
+        "lien": "#"
+    },
+    {
+        "nom": "L'Intrepida - Confiture de Gingembre et Curcuma",
+        "description": "La chaleur et les vertus du gingembre et du curcuma mariées dans une formule sucrée, avec des noisettes torréfiées. S'accorde particulièrement bien avec un fromage frais. ",
+        "poids": "180g",
+        "prix": "5.50€",
+        "image": "Intrepida.png",
+        "lien": "#"
+    }
+]

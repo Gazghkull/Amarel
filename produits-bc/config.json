@@ -1,0 +1,34 @@
+[
+    {
+        "nom": "L'Ensoleihat - Sirop de Gingembre & Curcuma",
+        "description": "Boisson concentrée sucrée, et chaleureusement relevée Ingr.: Eau, gingembre et curcuma frais, sucre, jus de citron.",
+        "poids": ["10cl","25cl","50cl","75cl"],
+        "prix": ["3€","5.50€","11€","16€"],
+        "image": "Ensoleihat.png",
+        "lien": "#"
+    },
+    {
+        "nom": "Coudekla - Concentré (peu sucré) de Gingembre & Curcuma",
+        "description": "Boisson concentrée à peine sucrée, pour varier du sirop, et donner un coup d'éclat à votre journée! Ingr.: Eau, gingembre et curcuma frais, jus de citron, sucre.",
+        "poids": ["10cl","25cl","50cl","75cl"],
+        "prix": ["3€","5.50€","11€","16€"],
+        "image": "None.png",
+        "lien": "#"
+    },
+    {
+        "nom": "Lo Maquisard Sirop de Romarin & Thym",
+        "description": "Boisson concentrée sucrée, au goût de promenade en garrigue au chant des cigales. Ingr.: Infusion de romarin et de thym, sucre, jus de citron.",
+        "poids": ["10cl","25cl","50cl","75cl"],
+        "prix": ["3€","5.50€","11€","16€"],
+        "image": "Lo-Maquisard.png",
+        "lien": "#"
+    },
+    {
+        "nom": "Sirop de Citron & Basilic ",
+        "description": "Boisson rafraichissante et tonique aux zestes de citrons subtilement associés à des feuilles fraiches de basilic Ingr.: Infusion de zestes de citron et feuilles de basilic vert, jus de citron, sucre.",
+        "poids": ["10cl","25cl","50cl","75cl"],
+        "prix": ["3€","5.50€","11€","16€"],
+        "image": "None2.png",
+        "lien": "#"
+    }
+]
